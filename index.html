@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Weddings by Ivora — Editorial wedding photography crafted with emotion, elegance and cinematic storytelling for couples who believe memories deserve to become art." />
+  <title>Weddings by Ivora — Editorial Wedding Photography</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Fonts: Cormorant Garamond (editorial serif) + Inter (modern sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- AOS scroll animations -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Lucide icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Film grain overlay -->
+  <div class="grain"></div>
+
+  <!-- Custom cursor -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-mark">IVORA</div>
+      <div class="loader-bar"><span></span></div>
+      <div class="loader-sub">Editorial Wedding Photography</div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar luxury-nav fixed-top">
+    <div class="container-fluid px-4 px-lg-5 d-flex align-items-center justify-content-between">
+      <a class="brand" href="#top">
+        <span class="brand-mark">IVORA</span>
+        <span class="brand-sub">— Weddings —</span>
+      </a>
+
+      <ul class="nav-links d-none d-lg-flex">
+        <li><a href="#about">About</a></li>
+        <li><a href="#stories">Stories</a></li>
+        <li><a href="#philosophy">Philosophy</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#testimonials">Voices</a></li>
+        <li><a href="#booking">Inquire</a></li>
+      </ul>
+
+      <a href="#booking" class="btn-ghost d-none d-md-inline-flex">Book Your Wedding</a>
+
+      <button class="menu-toggle d-lg-none" id="menuToggle" aria-label="menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#stories">Stories</a></li>
+      <li><a href="#philosophy">Philosophy</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#testimonials">Voices</a></li>
+      <li><a href="#booking">Inquire</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <header id="top" class="hero">
+    <div class="hero-bg" data-parallax="0.25">
+      <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2400&q=80" alt="Bride and groom golden hour" />
+      <div class="hero-overlay"></div>
+      <div class="light-leak light-leak-1"></div>
+      <div class="light-leak light-leak-2"></div>
+    </div>
+
+    <div class="hero-meta-top">
+      <span>Est. MMXIV</span>
+      <span class="dot">•</span>
+      <span>Mumbai · Udaipur · Paris</span>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow" data-reveal>— A Cinematic Wedding Atelier —</div>
+      <h1 class="hero-title">
+        <span class="line" data-reveal>Capturing</span>
+        <span class="line italic" data-reveal>Timeless</span>
+        <span class="line" data-reveal>Love Stories,</span>
+        <span class="line small" data-reveal>One frame at a time.</span>
+      </h1>
+
+      <p class="hero-lede" data-reveal>
+        Editorial wedding photography crafted with emotion, elegance and cinematic storytelling
+        for couples who believe memories deserve to become art.
+      </p>
+
+      <div class="hero-ctas" data-reveal>
+        <a href="#portfolio" class="btn-luxe btn-luxe-primary">
+          <span>View Our Stories</span>
+          <i data-lucide="arrow-up-right"></i>
+        </a>
+        <a href="#booking" class="btn-luxe btn-luxe-ghost">
+          <span>Book Your Wedding</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-bottom">
+      <div class="scroll-cue">
+        <span>Scroll</span>
+        <div class="line-down"></div>
+      </div>
+      <div class="hero-credit">No. 01 — Vol. XII</div>
+    </div>
+  </header>
+
+  <!-- Marquee divider -->
+  <section class="marquee">
+    <div class="marquee-track">
+      <span>Editorial</span><span class="bullet">✦</span>
+      <span>Cinematic</span><span class="bullet">✦</span>
+      <span>Timeless</span><span class="bullet">✦</span>
+      <span>Heirloom</span><span class="bullet">✦</span>
+      <span>Royal</span><span class="bullet">✦</span>
+      <span>Destination</span><span class="bullet">✦</span>
+      <span>Editorial</span><span class="bullet">✦</span>
+      <span>Cinematic</span><span class="bullet">✦</span>
+      <span>Timeless</span><span class="bullet">✦</span>
+      <span>Heirloom</span><span class="bullet">✦</span>
+      <span>Royal</span><span class="bullet">✦</span>
+      <span>Destination</span><span class="bullet">✦</span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section about-section">
+    <div class="container-xxl">
+      <div class="row g-5 align-items-end">
+        <div class="col-lg-5" data-aos="fade-up">
+          <div class="section-eyebrow">— Chapter I —</div>
+          <h2 class="display-serif">
+            A studio of <em>feeling</em>,<br/>
+            a language of <em>light</em>.
+          </h2>
+        </div>
+        <div class="col-lg-6 offset-lg-1" data-aos="fade-up" data-aos-delay="150">
+          <p class="lead-serif">
+            Weddings by Ivora is an editorial atelier devoted to authentic emotions, royal celebrations
+            and destination love stories — photographed as if every frame were destined for the
+            pages of a heritage magazine.
+          </p>
+          <p class="body-text">
+            From whispered vows in moonlit havelis to candle-lit Provençal courtyards,
+            our work lives at the intersection of fine art, cinema and couture. Every wedding
+            becomes an heirloom — meticulously composed, beautifully restrained, unmistakably yours.
+          </p>
+        </div>
+      </div>
+
+      <div class="row g-4 mt-5 about-imagery">
+        <div class="col-md-5" data-aos="fade-up">
+          <figure class="luxe-figure tall">
+            <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=1200&q=80" alt="Bridal portrait" />
+            <figcaption>Plate 01 — The Veil</figcaption>
+          </figure>
+        </div>
+        <div class="col-md-4 offset-md-1 d-flex flex-column gap-4 pt-md-5" data-aos="fade-up" data-aos-delay="200">
+          <blockquote class="pull-quote">
+            <span class="quote-mark">“</span>
+            We do not photograph weddings.<br/>
+            We <em>frame</em> the in-between.
+          </blockquote>
+          <figure class="luxe-figure">
+            <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1200&q=80" alt="Couple silhouette" />
+            <figcaption>Plate 02 — Golden Hour</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED STORIES -->
+  <section id="stories" class="section stories-section">
+    <div class="container-xxl">
+      <div class="d-flex flex-column flex-md-row align-items-md-end justify-content-between mb-5">
+        <div data-aos="fade-up">
+          <div class="section-eyebrow">— Chapter II —</div>
+          <h2 class="display-serif">Featured Wedding Stories</h2>
+        </div>
+        <p class="meta-text" data-aos="fade-up" data-aos-delay="150">
+          A curated selection from our archive — handpicked chapters from real love stories
+          captured across continents.
+        </p>
+      </div>
+
+      <div class="story-grid">
+        <article class="story-card tilt" data-aos="fade-up">
+          <div class="story-media">
+            <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=1400&q=80" alt="Royal wedding">
+          </div>
+          <div class="story-meta">
+            <span class="cat">Royal Weddings</span>
+            <h3>Of Palaces & Promises</h3>
+            <span class="loc">Udaipur, India</span>
+          </div>
+        </article>
+
+        <article class="story-card tilt" data-aos="fade-up" data-aos-delay="100">
+          <div class="story-media">
+            <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1400&q=80" alt="Destination wedding">
+          </div>
+          <div class="story-meta">
+            <span class="cat">Destination</span>
+            <h3>The Mediterranean Vow</h3>
+            <span class="loc">Amalfi Coast, Italy</span>
+          </div>
+        </article>
+
+        <article class="story-card tilt" data-aos="fade-up" data-aos-delay="200">
+          <div class="story-media">
+            <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=1400&q=80" alt="Night portraits">
+          </div>
+          <div class="story-meta">
+            <span class="cat">Night Portraits</span>
+            <h3>Beneath Lantern Light</h3>
+            <span class="loc">Marrakech, Morocco</span>
+          </div>
+        </article>
+
+        <article class="story-card tilt wide" data-aos="fade-up">
+          <div class="story-media">
+            <img src="https://images.unsplash.com/photo-1591604466107-ec97de577aff?auto=format&fit=crop&w=1800&q=80" alt="Traditional rituals">
+          </div>
+          <div class="story-meta">
+            <span class="cat">Traditional Rituals</span>
+            <h3>Threads of Heritage</h3>
+            <span class="loc">Jaipur, India</span>
+          </div>
+        </article>
+
+        <article class="story-card tilt" data-aos="fade-up" data-aos-delay="100">
+          <div class="story-media">
+            <img src="https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=1400&q=80" alt="Family moments">
+          </div>
+          <div class="story-meta">
+            <span class="cat">Family Moments</span>
+            <h3>The Ones We Love</h3>
+            <span class="loc">Florence, Italy</span>
+          </div>
+        </article>
+
+        <!-- <article class="story-card tilt" data-aos="fade-up" data-aos-delay="200">
+          <div class="story-media">
+            <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=1400&q=80" alt="Night portraits">
+          </div>
+          <div class="story-meta">
+            <span class="cat">Night Portraits</span>
+            <h3>Beneath Lantern Light</h3>
+            <span class="loc">Marrakech, Morocco</span>
+          </div>
+        </article> -->
+      </div>
+    </div>
+  </section>
+
+  <!-- PHILOSOPHY -->
+  <section id="philosophy" class="section philosophy-section">
+    <div class="container-xxl">
+      <div class="row align-items-center mb-5">
+        <div class="col-lg-7" data-aos="fade-up">
+          <div class="section-eyebrow">— Chapter III —</div>
+          <h2 class="display-serif">Our Philosophy</h2>
+        </div>
+        <div class="col-lg-5" data-aos="fade-up" data-aos-delay="150">
+          <p class="meta-text">
+            Four quiet principles that guide every wedding we photograph — distilled
+            from a decade of weddings, ateliers and editorial work.
+          </p>
+        </div>
+      </div>
+
+      <div class="row g-0 philosophy-grid">
+        <div class="col-md-6 col-lg-3 philosophy-block" data-aos="fade-up">
+          <div class="phi-num">01</div>
+          <i data-lucide="book-open" class="phi-icon"></i>
+          <h3>Storytelling</h3>
+          <p>Every wedding is a novel — we read between the lines, then write with light.</p>
+        </div>
+        <div class="col-md-6 col-lg-3 philosophy-block" data-aos="fade-up" data-aos-delay="100">
+          <div class="phi-num">02</div>
+          <i data-lucide="film" class="phi-icon"></i>
+          <h3>Cinematic Vision</h3>
+          <p>Composition, restraint, mood. We approach every frame like a director, not a documentarian.</p>
+        </div>
+        <div class="col-md-6 col-lg-3 philosophy-block" data-aos="fade-up" data-aos-delay="200">
+          <div class="phi-num">03</div>
+          <i data-lucide="heart" class="phi-icon"></i>
+          <h3>Emotion First</h3>
+          <p>We chase the breath before the kiss — the truth that lives in fractions of seconds.</p>
+        </div>
+        <div class="col-md-6 col-lg-3 philosophy-block" data-aos="fade-up" data-aos-delay="300">
+          <div class="phi-num">04</div>
+          <i data-lucide="sparkles" class="phi-icon"></i>
+          <h3>Luxury Experience</h3>
+          <p>Discreet, refined, considered — a service that mirrors the celebrations we photograph.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO HORIZONTAL SCROLL -->
+  <section id="portfolio" class="section portfolio-section">
+    <div class="container-xxl mb-5">
+      <div class="d-flex flex-column flex-md-row align-items-md-end justify-content-between">
+        <div data-aos="fade-up">
+          <div class="section-eyebrow">— Chapter IV —</div>
+          <h2 class="display-serif">The Portfolio Experience</h2>
+        </div>
+        <p class="meta-text" data-aos="fade-up" data-aos-delay="150">
+          Drag — or scroll — through cinematic spreads from our most beloved weddings.
+        </p>
+      </div>
+    </div>
+
+    <div class="hscroll" id="hscroll">
+      <div class="hscroll-track">
+        <figure class="hslide">
+          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1600&q=80" alt="">
+          <figcaption><span>Spread 01</span><strong>The First Glance</strong></figcaption>
+        </figure>
+        <figure class="hslide tall">
+          <img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=1200&q=80" alt="">
+          <figcaption><span>Spread 02</span><strong>Couture & Light</strong></figcaption>
+        </figure>
+        <figure class="hslide">
+          <img src="https://images.unsplash.com/photo-1606490194859-07c18c9f0968?auto=format&fit=crop&w=1600&q=80" alt="">
+          <figcaption><span>Spread 03</span><strong>The Ceremony</strong></figcaption>
+        </figure>
+        <figure class="hslide tall">
+          <img src="https://images.unsplash.com/photo-1522413452208-996ff3f3e740?auto=format&fit=crop&w=1200&q=80" alt="">
+          <figcaption><span>Spread 04</span><strong>Heirloom</strong></figcaption>
+        </figure>
+        <figure class="hslide">
+          <img src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&fit=crop&w=1600&q=80" alt="">
+          <figcaption><span>Spread 05</span><strong>Evening Romance</strong></figcaption>
+        </figure>
+        <figure class="hslide tall">
+          <img src="https://images.unsplash.com/photo-1604017011826-d3b4c23f8914?auto=format&fit=crop&w=1200&q=80" alt="">
+          <figcaption><span>Spread 06</span><strong>Sanctum</strong></figcaption>
+        </figure>
+        <figure class="hslide">
+          <img src="https://images.unsplash.com/photo-1525772764200-be829a350797?auto=format&fit=crop&w=1600&q=80" alt="">
+          <figcaption><span>Spread 07</span><strong>After Hours</strong></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="section testimonials-section">
+    <div class="container-xxl">
+      <div class="text-center mb-5">
+        <div class="section-eyebrow" data-aos="fade-up">— Chapter V —</div>
+        <h2 class="display-serif" data-aos="fade-up" data-aos-delay="100">Voices of Our Couples</h2>
+      </div>
+
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-6 col-lg-4" data-aos="fade-up">
+          <article class="testi-card">
+            <div class="stars">★★★★★</div>
+            <p>"The experience was beyond photography — it felt like living inside a beautiful film."</p>
+            <div class="who">
+              <span class="name">Aaradhya & Vihaan</span>
+              <span class="loc">Udaipur</span>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="150">
+          <article class="testi-card">
+            <div class="stars">★★★★★</div>
+            <p>"We cried while looking at our wedding gallery. Every page felt like a memory we'd forgotten and found again."</p>
+            <div class="who">
+              <span class="name">Eliana & Marco</span>
+              <span class="loc">Lake Como</span>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+          <article class="testi-card">
+            <div class="stars">★★★★★</div>
+            <p>"They captured emotions we didn't even realize happened. Heirloom in the truest sense of the word."</p>
+            <div class="who">
+              <span class="name">Sara & Rohan</span>
+              <span class="loc">Jaipur</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IVORA EXPERIENCE -->
+  <section class="section experience-section">
+    <div class="container-xxl text-center">
+      <div class="section-eyebrow" data-aos="fade-up">— Chapter VI —</div>
+      <h2 class="quote-display" data-aos="fade-up" data-aos-delay="100">
+        “More than photography,<br/>
+        <em>we preserve emotions forever.</em>”
+      </h2>
+      <div class="experience-imgs">
+       
+        <img data-aos="" src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=900&q=80" class="exp-img-l" alt="">
+       
+        <img data-aos="" data-aos-delay="200" src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=80" class="exp-img-r" alt="">
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section id="booking" class="section booking-section">
+    <div class="booking-bg">
+      <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=2000&q=80" alt="">
+      <div class="booking-veil"></div>
+    </div>
+
+    <div class="container-xxl position-relative">
+      <div class="row">
+        <div class="col-lg-5" data-aos="fade-up">
+          <div class="section-eyebrow light">— Chapter VII —</div>
+          <h2 class="display-serif light">Begin Your Story</h2>
+          <p class="meta-text light">
+            A limited number of weddings are accepted each season. Share a few details
+            and our atelier will respond within 48 hours.
+          </p>
+          <div class="atelier-contact light">
+            <div><span>Atelier</span> Mumbai · Udaipur · Paris</div>
+            <div><span>Email</span> hello@weddingsbyivora.com</div>
+            <div><span>Instagram</span> @weddingsbyivora</div>
+          </div>
+        </div>
+
+        <div class="col-lg-6 offset-lg-1" data-aos="fade-up" data-aos-delay="150">
+          <form class="luxe-form" id="inquireForm" onsubmit="return false;">
+            <div class="row g-4">
+              <div class="col-md-6">
+                <label>Bride's Name</label>
+                <input type="text" placeholder="Aaradhya" required>
+              </div>
+              <div class="col-md-6">
+                <label>Groom's Name</label>
+                <input type="text" placeholder="Vihaan" required>
+              </div>
+              <div class="col-md-6">
+                <label>Wedding Date</label>
+                <input type="date">
+              </div>
+              <div class="col-md-6">
+                <label>Destination</label>
+                <input type="text" placeholder="Udaipur, India">
+              </div>
+              <div class="col-md-6">
+                <label>Phone</label>
+                <input type="tel" placeholder="+91">
+              </div>
+              <div class="col-md-6">
+                <label>Email</label>
+                <input type="email" placeholder="you@elegance.com" required>
+              </div>
+              <div class="col-12">
+                <label>A Few Words About Your Day</label>
+                <textarea rows="4" placeholder="Tell us a little about your love story..."></textarea>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn-luxe btn-luxe-primary w-100 justify-content-center">
+                  <span>Send Inquiry</span>
+                  <i data-lucide="send"></i>
+                </button>
+                <div class="form-success" id="formSuccess">
+                  Thank you. Your inquiry has been received — we will be in touch within 48 hours.
+                </div>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="luxe-footer">
+    <div class="container-xxl">
+      <div class="row align-items-center">
+        <div class="col-md-4">
+          <div class="brand">
+            <span class="brand-mark">IVORA</span>
+            <span class="brand-sub">— Weddings —</span>
+          </div>
+        </div>
+        <div class="col-md-4 text-center">
+          <div class="foot-links">
+            <a href="#"><i data-lucide="instagram"></i> Instagram</a>
+            <a href="#"><i data-lucide="image"></i> Pinterest</a>
+            <a href="#"><i data-lucide="video"></i> Vimeo</a>
+            <a href="mailto:hello@weddingsbyivora.com"><i data-lucide="mail"></i> Email</a>
+          </div>
+        </div>
+        <div class="col-md-4 text-md-end">
+          <small class="copy">© <span id="yr"></span> Weddings by Ivora · All rights reserved</small>
+        </div>
+      </div>
+      <div class="thin-divider"></div>
+      <div class="row">
+        <div class="col-12 text-center">
+          <small class="foot-fine">Editorial wedding photography · Crafted in India · Photographed worldwide</small>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <!-- Lenis smooth scroll -->
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
